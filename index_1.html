@@ -1,0 +1,903 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Capuchin lạc lối — chỉ mục cá nhân, fandom và hồ sơ nhân vật Koun Rinya.">
+<meta name="theme-color" content="#0e0d13">
+<meta property="og:title" content="Capuchin lạc lối">
+<meta property="og:description" content="Chỉ mục cá nhân · Fandom · Hồ sơ Koun Rinya">
+<meta property="og:type" content="profile">
+<title>Capuchin lạc lối — Chỉ mục</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&family=Caveat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='24' font-size='24' font-family='serif' fill='%23a78bd6'%3EC%3C/text%3E%3C/svg%3E">
+<style>
+  /* ---------- tokens ---------- */
+  :root {
+    --bg: #0e0d13;
+    --bg-elev: #15131c;
+    --bg-card: #1a1723;
+    --hairline: #2a2634;
+    --hairline-strong: #3d3547;
+
+    --ink: #eae4d3;          /* parchment text */
+    --ink-muted: #8b8676;
+    --ink-dim: #605b52;
+
+    --violet: #b39ce0;        /* Alp - ác mộng */
+    --violet-deep: #7b5eb7;
+    --azure: #82b5db;         /* Baku - mộng */
+    --azure-deep: #4a7fa8;
+    --candle: #d4b06a;        /* highlight / hover */
+    --blood: #8a3a3a;         /* status: đã chết */
+
+    --serif: 'Fraunces', 'Times New Roman', serif;
+    --sans: 'Instrument Sans', 'Inter', system-ui, sans-serif;
+    --script: 'Caveat', 'Bradley Hand', cursive;
+
+    --measure: 68ch;
+    --gutter: clamp(1.25rem, 4vw, 2.5rem);
+    --section-y: clamp(4.5rem, 10vw, 8rem);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* ---------- reset ---------- */
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+    background-image:
+      radial-gradient(circle at 15% 10%, rgba(179, 156, 224, 0.06), transparent 55%),
+      radial-gradient(circle at 85% 85%, rgba(130, 181, 219, 0.05), transparent 60%),
+      radial-gradient(rgba(234, 228, 211, 0.045) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 22px 22px;
+    background-attachment: fixed, fixed, fixed;
+    min-height: 100vh;
+  }
+
+  ::selection { background: var(--violet-deep); color: var(--ink); }
+
+  a { color: inherit; text-decoration: none; }
+  a:focus-visible, button:focus-visible {
+    outline: 2px solid var(--candle);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  /* ---------- layout ---------- */
+  .wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+  }
+  .narrow { max-width: 780px; }
+
+  section { padding-block: var(--section-y); position: relative; }
+  section + section { border-top: 1px solid var(--hairline); }
+
+  /* ---------- nav ---------- */
+  nav.top {
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    background: rgba(14, 13, 19, 0.72);
+    border-bottom: 1px solid var(--hairline);
+  }
+  nav.top .row {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 58px;
+    max-width: 1120px; margin: 0 auto; padding: 0 var(--gutter);
+  }
+  nav.top .brand {
+    font-family: var(--script);
+    font-size: 1.35rem;
+    color: var(--ink);
+    letter-spacing: 0.01em;
+  }
+  nav.top .brand::before {
+    content: '';
+    display: inline-block; width: 7px; height: 7px; border-radius: 50%;
+    background: var(--violet); margin-right: 10px; vertical-align: middle;
+    box-shadow: 0 0 12px var(--violet);
+  }
+  nav.top ul {
+    list-style: none; padding: 0; margin: 0;
+    display: flex; gap: clamp(0.85rem, 2.5vw, 1.75rem);
+    font-family: var(--sans);
+    font-size: 0.82rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  nav.top ul a { transition: color 0.2s ease; }
+  nav.top ul a:hover { color: var(--candle); }
+  @media (max-width: 640px) {
+    nav.top ul li:nth-child(n+3) { display: none; }
+  }
+
+  /* ---------- eyebrow ---------- */
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    margin: 0 0 1.25rem 0;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .eyebrow::before {
+    content: ''; width: 28px; height: 1px; background: var(--hairline-strong);
+  }
+
+  /* ---------- hero ---------- */
+  #hero {
+    min-height: 88vh;
+    display: flex; flex-direction: column; justify-content: center;
+    padding-top: calc(var(--section-y) + 1rem);
+  }
+  #hero .stack { max-width: 900px; }
+  .hero-script {
+    font-family: var(--script);
+    font-size: clamp(3.5rem, 11vw, 8.5rem);
+    font-weight: 500;
+    line-height: 0.95;
+    color: var(--ink);
+    margin: 0;
+    letter-spacing: -0.005em;
+    transform: rotate(-1.5deg);
+    display: inline-block;
+  }
+  .hero-serif {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    line-height: 1;
+    margin: -0.15em 0 0 clamp(1rem, 5vw, 4rem);
+    color: var(--violet);
+    letter-spacing: -0.02em;
+    font-variation-settings: 'opsz' 144;
+  }
+  .hero-lede {
+    margin-top: clamp(2rem, 5vw, 3.5rem);
+    max-width: 46ch;
+    font-size: clamp(1.05rem, 1.5vw, 1.2rem);
+    line-height: 1.55;
+    color: var(--ink);
+  }
+  .hero-lede em {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--violet);
+  }
+  .hero-meta {
+    margin-top: 2rem;
+    display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem;
+    font-family: var(--sans);
+    font-size: 0.78rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .hero-meta span { display: inline-flex; align-items: center; gap: 0.6rem; }
+  .hero-meta span + span::before {
+    content: '·'; color: var(--ink-dim); margin-right: 1.25rem; margin-left: -1.5rem;
+  }
+  .hero-scroll {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-dim);
+    display: inline-flex; align-items: center; gap: 0.75rem;
+  }
+  .hero-scroll::after {
+    content: '';
+    width: 1px; height: 40px;
+    background: linear-gradient(to bottom, var(--hairline-strong), transparent);
+    display: inline-block;
+    animation: descend 2.4s ease-in-out infinite;
+  }
+  @keyframes descend {
+    0%, 100% { transform: scaleY(0.6); transform-origin: top; opacity: 0.4; }
+    50% { transform: scaleY(1); opacity: 1; }
+  }
+
+  /* ---------- section headings ---------- */
+  h2.section-h {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.05;
+    margin: 0 0 2.5rem 0;
+    color: var(--ink);
+    font-variation-settings: 'opsz' 144;
+    letter-spacing: -0.015em;
+  }
+  h2.section-h .amp {
+    font-family: var(--script);
+    font-style: normal;
+    color: var(--violet);
+    font-size: 0.85em;
+    display: inline-block;
+    transform: translateY(0.05em);
+  }
+
+  h3.sub-h {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: var(--ink);
+    margin: 0 0 1rem 0;
+    letter-spacing: -0.005em;
+  }
+
+  /* ---------- prose ---------- */
+  p { margin: 0 0 1em 0; max-width: var(--measure); }
+  .prose { color: var(--ink); }
+  .prose p { font-size: 1.02rem; line-height: 1.7; }
+
+  /* ---------- info list (labeled rows like the notebook) ---------- */
+  .info-list {
+    list-style: none; padding: 0; margin: 0;
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.85rem 2rem;
+    font-family: var(--sans);
+    font-size: 0.98rem;
+  }
+  .info-list dt {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    color: var(--violet);
+    letter-spacing: 0.01em;
+  }
+  .info-list dd { margin: 0; color: var(--ink); }
+  .info-list dd a { border-bottom: 1px solid var(--hairline-strong); padding-bottom: 1px; transition: border-color 0.2s, color 0.2s; }
+  .info-list dd a:hover { color: var(--candle); border-color: var(--candle); }
+
+  /* ---------- about grid ---------- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: clamp(2rem, 5vw, 4.5rem);
+    align-items: start;
+  }
+  @media (max-width: 720px) {
+    .about-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ---------- fandom / bias list ---------- */
+  .catalog {
+    list-style: none; padding: 0; margin: 0;
+    display: grid;
+    gap: 0;
+    border-top: 1px solid var(--hairline);
+  }
+  .catalog li {
+    display: grid;
+    grid-template-columns: 3rem 1fr auto;
+    gap: 1.5rem;
+    padding: 1.1rem 0;
+    border-bottom: 1px solid var(--hairline);
+    align-items: baseline;
+    transition: padding-left 0.25s ease;
+  }
+  .catalog li:hover { padding-left: 0.75rem; }
+  .catalog .num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 0.9rem;
+    color: var(--ink-dim);
+  }
+  .catalog .title {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    color: var(--ink);
+  }
+  .catalog .title em {
+    font-family: var(--script);
+    color: var(--violet);
+    font-style: normal;
+    font-size: 1.1rem;
+    margin-left: 0.5rem;
+  }
+  .catalog .tag {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+  .catalog .tag.on { color: var(--candle); }
+  .catalog .tag.off { color: var(--ink-dim); }
+
+  /* ---------- OC dossier ---------- */
+  #oc {
+    background:
+      radial-gradient(ellipse at top, rgba(123, 94, 183, 0.08), transparent 55%),
+      var(--bg);
+  }
+  .dossier-marker {
+    font-family: var(--sans);
+    font-size: 0.7rem;
+    letter-spacing: 0.4em;
+    text-transform: uppercase;
+    color: var(--blood);
+    margin-bottom: 1rem;
+    display: flex; align-items: center; gap: 0.75rem;
+  }
+  .dossier-marker::before {
+    content: ''; width: 12px; height: 12px; border-radius: 50%;
+    background: var(--blood);
+    box-shadow: 0 0 14px rgba(138, 58, 58, 0.6);
+    animation: pulse 3s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 0.6; }
+    50% { opacity: 1; }
+  }
+
+  .dossier-name {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(3rem, 8vw, 6rem);
+    line-height: 0.95;
+    margin: 0 0 0.5rem 0;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+    font-variation-settings: 'opsz' 144;
+  }
+  .dossier-name .em {
+    font-style: italic;
+    color: var(--violet);
+  }
+  .dossier-alias {
+    font-family: var(--script);
+    font-size: 1.6rem;
+    color: var(--azure);
+    margin: 0 0 2rem 0;
+  }
+
+  .dossier-basics {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: clamp(2rem, 5vw, 4rem);
+    margin-top: 3rem;
+    padding: 2rem 0;
+    border-top: 1px solid var(--hairline);
+    border-bottom: 1px solid var(--hairline);
+  }
+  @media (max-width: 720px) {
+    .dossier-basics { grid-template-columns: 1fr; gap: 1.5rem; }
+  }
+
+  /* ---------- SIGNATURE: dual nature split ---------- */
+  .duality {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    position: relative;
+    border: 1px solid var(--hairline);
+    background: var(--bg-elev);
+  }
+  .duality::before {
+    content: '';
+    position: absolute;
+    left: 50%; top: 0; bottom: 0;
+    width: 1px;
+    background: linear-gradient(to bottom, transparent, var(--hairline-strong) 15%, var(--hairline-strong) 85%, transparent);
+  }
+  @media (max-width: 780px) {
+    .duality { grid-template-columns: 1fr; }
+    .duality::before {
+      left: 0; right: 0; top: 50%; bottom: auto;
+      width: auto; height: 1px;
+      background: linear-gradient(to right, transparent, var(--hairline-strong) 15%, var(--hairline-strong) 85%, transparent);
+    }
+  }
+
+  .nature {
+    padding: clamp(2rem, 4vw, 3rem);
+    position: relative;
+  }
+  .nature .glyph {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 5rem;
+    line-height: 1;
+    opacity: 0.4;
+    position: absolute;
+    top: 1.5rem; right: 1.5rem;
+    pointer-events: none;
+  }
+  .nature.baku { --accent: var(--azure); --accent-deep: var(--azure-deep); }
+  .nature.alp  { --accent: var(--violet); --accent-deep: var(--violet-deep); }
+
+  .nature .glyph { color: var(--accent); }
+  .nature .kind {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+  }
+  .nature .n-name {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 2.4rem;
+    line-height: 1;
+    margin: 0 0 0.5rem 0;
+    color: var(--ink);
+    font-variation-settings: 'opsz' 144;
+  }
+  .nature .n-sub {
+    font-family: var(--script);
+    color: var(--accent);
+    font-size: 1.3rem;
+    margin: 0 0 1.75rem 0;
+  }
+  .nature ul {
+    list-style: none; padding: 0; margin: 0;
+    display: grid; gap: 1rem;
+  }
+  .nature ul li {
+    position: relative;
+    padding-left: 1.25rem;
+    font-size: 0.96rem;
+    line-height: 1.6;
+    color: var(--ink);
+  }
+  .nature ul li::before {
+    content: '+';
+    position: absolute; left: 0; top: 0.1em;
+    color: var(--accent);
+    font-family: var(--serif);
+    font-weight: 400;
+  }
+  .nature ul li.arrow::before { content: '→'; font-size: 0.9em; }
+  .nature ul li.note::before  { content: '◆'; font-size: 0.55em; top: 0.55em; }
+  .nature ul li em {
+    font-family: var(--serif);
+    font-style: italic;
+    color: var(--accent);
+  }
+
+  /* ---------- capability block ---------- */
+  .caps {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+  }
+  @media (max-width: 720px) { .caps { grid-template-columns: 1fr; } }
+  .cap {
+    background: var(--bg-elev);
+    border: 1px solid var(--hairline);
+    padding: 1.5rem 1.75rem;
+  }
+  .cap h4 {
+    font-family: var(--sans);
+    font-size: 0.72rem;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--candle);
+    margin: 0 0 0.75rem 0;
+    font-weight: 500;
+  }
+  .cap .state {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.35rem;
+    margin: 0 0 1rem 0;
+    color: var(--ink);
+  }
+  .cap ul {
+    list-style: none; padding: 0; margin: 0;
+    display: grid; gap: 0.6rem;
+    font-size: 0.94rem;
+  }
+  .cap ul li {
+    padding-left: 1rem;
+    position: relative;
+    color: var(--ink);
+  }
+  .cap ul li::before {
+    content: '—';
+    position: absolute; left: 0; top: 0;
+    color: var(--ink-dim);
+  }
+  .cap ul li.pro::before { content: '+'; color: var(--azure); }
+  .cap ul li.con::before { content: '−'; color: var(--violet); }
+
+  /* ---------- lineage / timeline ---------- */
+  .lineage {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+  @media (max-width: 720px) { .lineage { grid-template-columns: 1fr; } }
+
+  .lineage-block {
+    border-left: 1px solid var(--hairline-strong);
+    padding-left: 1.5rem;
+  }
+  .lineage-block ul {
+    list-style: none; padding: 0; margin: 1rem 0 0 0;
+    display: grid; gap: 0.85rem;
+    font-size: 0.98rem;
+  }
+  .lineage-block ul li {
+    position: relative;
+    padding-left: 1.25rem;
+  }
+  .lineage-block ul li::before {
+    content: '—';
+    position: absolute; left: 0; color: var(--violet);
+  }
+  .lineage-block ul li.consequence::before { content: '→'; color: var(--candle); }
+
+  /* ---------- notes / footer ---------- */
+  .notes-block {
+    margin-top: clamp(3rem, 6vw, 5rem);
+    padding: 1.75rem 2rem;
+    background: rgba(138, 58, 58, 0.06);
+    border-left: 3px solid var(--blood);
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 1.05rem;
+    color: var(--ink);
+  }
+  .notes-block strong {
+    font-family: var(--sans);
+    font-style: normal;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    color: var(--blood);
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+  }
+
+  footer.foot {
+    padding: 4rem 0 3rem 0;
+    border-top: 1px solid var(--hairline);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    color: var(--ink-muted);
+  }
+  footer.foot .row {
+    display: flex; justify-content: space-between; flex-wrap: wrap; gap: 1rem;
+    align-items: baseline;
+  }
+  footer.foot .sig {
+    font-family: var(--script);
+    font-size: 1.35rem;
+    color: var(--ink);
+  }
+  footer.foot .fine {
+    font-style: italic;
+    color: var(--ink-dim);
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.9s ease-out, transform 0.9s ease-out;
+  }
+  .reveal.in { opacity: 1; transform: none; }
+
+</style>
+</head>
+<body>
+
+<nav class="top" aria-label="Chỉ mục trang">
+  <div class="row">
+    <a href="#top" class="brand">Capuchin</a>
+    <ul>
+      <li><a href="#about">Về tôi</a></li>
+      <li><a href="#platforms">Nền tảng</a></li>
+      <li><a href="#fandoms">Fandom</a></li>
+      <li><a href="#oc">Koun Rinya</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap" id="top">
+
+  <!-- ================= HERO ================= -->
+  <section id="hero">
+    <div class="stack">
+      <p class="eyebrow">Chỉ mục · 2026</p>
+      <h1 class="hero-script">Capuchin</h1>
+      <p class="hero-serif">lạc lối</p>
+      <p class="hero-lede">
+        Một tài khoản được lập ra để <em>tái hoà nhập cộng đồng</em> sau
+        một khoảng thoát mạng khá dài. Ở đây có tôi, có OC, và có những thế giới
+        tôi đang mượn tạm để kể chuyện. Nếu tôi lỡ dùng sai thuật ngữ hay
+        không hiểu điều gì đó — xin cứ chỉ điểm nhẹ nhàng.
+      </p>
+      <div class="hero-meta">
+        <span>Aries</span>
+        <span>He / Him</span>
+        <span>Nghệ danh · OC · Vũ trụ song song</span>
+      </div>
+      <p class="hero-scroll">Kéo xuống để đọc</p>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <p class="eyebrow">01 · Về tôi</p>
+    <h2 class="section-h">Một người viết <span class="amp">&amp;</span><br>một kẻ vẽ mộng.</h2>
+
+    <div class="about-grid">
+      <dl class="info-list">
+        <dt>Tên</dt>       <dd>Capuchin</dd>
+        <dt>Sign</dt>      <dd>Aries</dd>
+        <dt>Đại từ</dt>    <dd>He / Him</dd>
+        <dt>OC</dt>        <dd>Koun Rinya</dd>
+        <dt>Vai trò</dt>   <dd>Phản anh hùng · Giáo viên</dd>
+      </dl>
+      <div class="prose">
+        <p>
+          Hiện tại tôi chỉ có <em style="font-family:var(--serif);font-style:italic;color:var(--violet)">một OC duy nhất — Koun Rinya</em> —
+          nhưng cô xuất hiện ở nhiều vũ trụ khác nhau, mỗi thế giới có
+          cốt truyện riêng. Thiết lập tính cách thì giữ nguyên xuyên suốt.
+        </p>
+        <p style="color: var(--ink-muted); font-size: 0.95rem; margin-top: 1.5rem;">
+          Tôi đặc biệt kị OOC rất nặng. Nếu bạn đọc tác phẩm của tôi, xin đọc
+          nhân vật đúng như tôi đã dựng. Không sao chép, không repost khi
+          chưa xin phép.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PLATFORMS ================= -->
+  <section id="platforms">
+    <p class="eyebrow">02 · Nền tảng</p>
+    <h2 class="section-h">Bạn có thể gặp tôi ở đây.</h2>
+
+    <dl class="info-list narrow" style="max-width: 640px;">
+      <dt>Facebook</dt> <dd><a href="#" rel="me">Capuchin lạc lối</a></dd>
+      <dt>X</dt>        <dd><a href="#" rel="me">@Capuchin_ll</a></dd>
+      <dt>Wattpad</dt>  <dd><a href="#" rel="me">Capuchin_ll</a></dd>
+      <dt>TikTok</dt>   <dd><a href="#" rel="me">@capuchin_ll</a></dd>
+    </dl>
+    <p style="color: var(--ink-dim); font-size: 0.85rem; font-style: italic; margin-top: 2rem; font-family: var(--serif);">
+      * Cập nhật đường dẫn thật ở phần &lt;a href&gt; trong file HTML.
+    </p>
+  </section>
+
+  <!-- ================= FANDOMS ================= -->
+  <section id="fandoms">
+    <p class="eyebrow">03 · Fandom</p>
+    <h2 class="section-h">Những thế giới tôi đang mượn.</h2>
+
+    <ul class="catalog">
+      <li>
+        <span class="num">i.</span>
+        <span class="title">Wind Breakers <em>— Endo Yamato</em></span>
+        <span class="tag off">Đã off</span>
+      </li>
+      <li>
+        <span class="num">ii.</span>
+        <span class="title">Miyabichi no Onmyouji</span>
+        <span class="tag off">Đã off</span>
+      </li>
+      <li>
+        <span class="num">iii.</span>
+        <span class="title">Youkai Gakkou no Sensei Hajimemashita <em>— Takahashi Akira</em></span>
+        <span class="tag on">Đang hoạt động</span>
+      </li>
+      <li>
+        <span class="num">iv.</span>
+        <span class="title">Tokyo Revengers <em>— Sano Manjiro</em></span>
+        <span class="tag off">Đã off</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- ================= OC KOUN RINYA ================= -->
+  <section id="oc">
+    <p class="dossier-marker">Hồ sơ · Tình trạng: Đã chết</p>
+    <h2 class="dossier-name">Koun <span class="em">Rinya</span></h2>
+    <p class="dossier-alias">Baku &amp; Alp — kẻ ăn mộng, kẻ gieo ác mộng.</p>
+
+    <div class="dossier-basics">
+      <dl class="info-list">
+        <dt>Tên</dt>       <dd>Koun Rinya</dd>
+        <dt>Tuổi</dt>      <dd>38</dd>
+        <dt>Sinh nhật</dt> <dd>25 · 12</dd>
+        <dt>Nhóm máu</dt>  <dd>A</dd>
+        <dt>Chủng</dt>     <dd>Yokai (Alp + Baku)</dd>
+        <dt>Tình trạng</dt><dd style="color: var(--blood);">Đã chết</dd>
+      </dl>
+      <div class="prose">
+        <p style="font-family: var(--serif); font-style: italic; font-size: 1.15rem; line-height: 1.6;">
+          Một sinh vật lai. Nửa Nhật — nửa Đức. Nửa hiền — nửa ác. Sinh ra không được cha mẹ dạy
+          cách tự tái tạo yêu lực, nên hai bản thể trong cô nuôi lấy nhau: <span style="color: var(--violet)">Alp</span>
+          gieo ác mộng vào chính đầu cô, <span style="color: var(--azure)">Baku</span> nuốt chửng chúng
+          để duy trì sức mạnh vô hạn.
+        </p>
+      </div>
+    </div>
+
+    <!-- SIGNATURE: dual nature -->
+    <div class="duality" role="group" aria-label="Bản chất kép của Koun Rinya">
+      <div class="nature baku">
+        <span class="glyph" aria-hidden="true">獏</span>
+        <p class="kind">Bản thể · Nhật</p>
+        <h3 class="n-name">Baku</h3>
+        <p class="n-sub">Thực Mộng Mơ</p>
+        <ul>
+          <li>Là yêu quái, nhưng giúp người bằng cách <em>ăn ác mộng</em> — dù chính linh hồn xấu là nguồn cơn của chúng.</li>
+          <li>Nơi nào Baku xuất hiện, yêu quái và ma đều phải chạy trốn. Vì vậy được cho là mang lại may mắn và sức khoẻ.</li>
+          <li class="note">Được mô tả như một loài lai được các vị thần tạo ra từ phần dư thừa của các sinh vật khác.</li>
+          <li class="arrow">Thực tế: chưa ai từng thấy Baku bao giờ.</li>
+          <li>Đáp lại lời gọi của những cái tên khác nhau, xuất hiện mỗi khi có ai đó khẩn cầu.</li>
+          <li>Nếu ăn quá đà — chúng sẽ nuốt luôn <em>ước mơ, niềm tin, hy vọng</em>, để lại một cuộc đời trống rỗng.</li>
+          <li class="note">Truyền thuyết nói: ngủ trên một tấm da Baku thì bệnh tật lùi xa. Cũng vì thế mà trong nhiều câu chuyện, Baku bị lôi ra để lột da.</li>
+        </ul>
+      </div>
+      <div class="nature alp">
+        <span class="glyph" aria-hidden="true">A</span>
+        <p class="kind">Bản thể · Đức</p>
+        <h3 class="n-name">Alp</h3>
+        <p class="n-sub">Der Alptraum</p>
+        <ul>
+          <li>Là yêu quái chuyên <em>gieo rắc ác mộng</em> và gây ra hiện tượng bóng đè.</li>
+          <li>Thường mang hình dáng giống nam giới.</li>
+          <li>Trèo lên ngực nạn nhân trong lúc ngủ, khiến họ khó thở và gặp mộng kinh hoàng.</li>
+          <li class="note">Đôi khi được ví như ma cà rồng — có thể tàng hình và biến hoá.</li>
+          <li class="arrow">Nguồn gốc: ác quỷ thuỷ hệ / linh hồn người đã khuất / người bị nguyền rủa.</li>
+          <li><em>Yếu thuật:</em> tạo ra ác mộng; tàng hình vài phút và biến hình — thời gian phụ thuộc vào lượng yêu lực còn lại.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Powers -->
+    <div style="margin-top: clamp(3.5rem, 7vw, 6rem);">
+      <h3 class="sub-h" style="font-style: italic; color: var(--azure); font-size: 1.6rem;">Yếu thuật · Nội tâm và Ngoại vật</h3>
+      <div class="prose">
+        <p>
+          Bất cứ cảm xúc tiêu cực nào — <em style="font-family: var(--serif); font-style: italic; color: var(--violet)">tuyệt vọng, xui xẻo, ganh ghét</em> —
+          đều được xem là ác mộng và đều có thể bị ăn.
+        </p>
+        <p style="margin-top: 1.5rem;">Rinya có thể ăn:</p>
+        <ul style="list-style: none; padding: 0; margin: 1rem 0 0 0; display: grid; gap: 0.6rem;">
+          <li style="padding-left: 1.5rem; position: relative; font-size: 0.98rem;"><span style="position: absolute; left: 0; color: var(--azure);">◆</span> Đồ vật có sự sáng gắn với giấc ngủ và ác mộng của người khác.</li>
+          <li style="padding-left: 1.5rem; position: relative; font-size: 0.98rem;"><span style="position: absolute; left: 0; color: var(--azure);">◆</span> Linh hồn tà ác.</li>
+          <li style="padding-left: 1.5rem; position: relative; font-size: 0.98rem;"><span style="position: absolute; left: 0; color: var(--azure);">◆</span> Ước mơ, hy vọng, may mắn.</li>
+        </ul>
+        <p style="margin-top: 1.5rem; font-family: var(--serif); font-style: italic; color: var(--candle);">
+          → Tất cả những gì cô ăn đều có thể được chuyển hoá thành yêu lực.
+        </p>
+      </div>
+    </div>
+
+    <!-- Combat mechanics -->
+    <div style="margin-top: clamp(3.5rem, 7vw, 6rem);">
+      <h3 class="sub-h" style="font-style: italic; color: var(--violet); font-size: 1.6rem;">Chiến thuật · Vận dụng và Khắc chế</h3>
+      <div class="prose">
+        <p>
+          <strong style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--candle); font-weight: 500;">Buff nội tại:</strong>
+          Alp khiến đối tượng nghĩ về một cơn ác mộng, Baku nuốt chửng nó.
+        </p>
+        <p>
+          <strong style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--blood); font-weight: 500;">Khắc chế cứng:</strong>
+          Bones cốt trận · Takiyasha · người đã chết. Yếu lực của Rinya không thể chạm tới họ.
+        </p>
+        <p>
+          <strong style="font-family: var(--sans); font-size: 0.75rem; letter-spacing: 0.25em; text-transform: uppercase; color: var(--azure); font-weight: 500;">Nerf đối thủ:</strong>
+          Bằng may mắn, tín thân và ước mơ (phá tinh thần), sau đó tạo ác mộng khiến đối phương sợ hãi.
+        </p>
+      </div>
+    </div>
+
+    <!-- Alive vs Dead states -->
+    <div class="caps">
+      <div class="cap">
+        <h4>Khi còn sống</h4>
+        <p class="state">Chơi được phép và vật lý</p>
+        <ul>
+          <li class="pro">Yêu lực vô hạn</li>
+          <li class="pro">Thể chất vô địch</li>
+          <li class="con">Não bộ có thể ngưng kịp nếu bị sốc quá tải — không phân biệt được thực và ảo.</li>
+        </ul>
+      </div>
+      <div class="cap">
+        <h4>Khi đã chết</h4>
+        <p class="state">Chỉ chơi được phép thuật</p>
+        <ul>
+          <li class="pro">Vẫn tồn tại dưới dạng linh hồn — yêu lực vẫn vô hạn.</li>
+          <li class="con">Chỉ Dodomeki hỗ trợ mới có thể nhìn thấy.</li>
+          <li class="con">Chỉ xuất hiện được khi họ ngủ.</li>
+          <li class="con">Chỉ Haru nhìn được.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Current body state -->
+    <div class="notes-block" style="margin-top: 3rem;">
+      <strong>Tình trạng cơ thể hiện tại</strong>
+      Bị đóng băng và nhốt bên dưới giường cũ của phòng hồi sử đảo biệt —
+      để phong bế yêu lực khỏi bị đào bới. Cốt để bệnh nhân nào cần đổi hồi sử
+      cho những ai còn sống. <em>(Do truyền thuyết cũ về Baku.)</em>
+    </div>
+
+    <!-- Lineage -->
+    <div class="lineage">
+      <div class="lineage-block">
+        <h3 class="sub-h" style="font-style: italic; color: var(--violet); font-size: 1.4rem;">Gia phả</h3>
+        <ul>
+          <li>Bố · Thuỷ nhân (Nhật) — yêu sáu dạng</li>
+          <li>Mẹ · Kí nữ (Đức)</li>
+          <li class="consequence">Cả hai đã chết do tai nạn.</li>
+          <li class="consequence">Rinya bị bỏ lại một mình từ khi còn rất nhỏ.</li>
+        </ul>
+      </div>
+      <div class="lineage-block">
+        <h3 class="sub-h" style="font-style: italic; color: var(--azure); font-size: 1.4rem;">Khi còn là học sinh</h3>
+        <ul>
+          <li>Học sinh của Hyakki — cùng khoá với Yamamoto và Akira.</li>
+          <li>Được hiệu trưởng Ashiya Douma chăm sóc đặc biệt.</li>
+          <li class="consequence">Chơi cùng Akira và Yamamoto từ nhỏ.</li>
+        </ul>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="foot">
+    <p style="font-style: italic; font-family: var(--serif); font-size: 1.05rem; margin-bottom: 2rem; color: var(--ink);">
+      <em style="color: var(--violet)">Do not repost without permission.</em>
+      Cảm ơn bạn đã ghé qua — chúc một ngày tốt lành.
+    </p>
+    <div class="row">
+      <span class="sig">— Capuchin</span>
+      <span class="fine">@Capuchin · 2026</span>
+    </div>
+  </footer>
+
+</main>
+
+<script>
+  // gentle scroll reveal
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('section, .duality, .caps, .lineage, .notes-block').forEach(el => {
+    el.classList.add('reveal'); io.observe(el);
+  });
+</script>
+
+</body>
+</html>
